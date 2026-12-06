@@ -1,0 +1,2 @@
+Hello from Linux over Bluetooth!
+If you can read this on the other device, the transfer worked.
